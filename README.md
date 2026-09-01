@@ -13,13 +13,32 @@ This repo is a thin Agent Plugin for DunSocial's hosted MCP. It is not the produ
 | Auth | OAuth in the client |
 | Registry name | `com.dunsocial/dunsocial` |
 
-Hosted only. No API key, no token paste, and no `Authorization` header in `mcp.json`. Confirm with the user before publishing a post.
+Hosted only. No API key, no token paste, and no `Authorization` header in MCP config. Confirm with the user before publishing a post.
 
-## Install the plugin
+## Install
+
+### Claude Code
+
+```bash
+/plugin marketplace add thisuxhq/dunsocial-plugin
+/plugin install dunsocial@dunsocial
+```
+
+Or load this repo for one session:
+
+```bash
+claude --plugin-dir /path/to/dunsocial-plugin
+```
+
+After install, open `/mcp`, connect DunSocial, and finish the browser OAuth prompt. Sign in, choose a workspace, and grant the scopes you want. Wait until that approval finishes. The agent should not type passwords or paste tokens.
+
+Submit this public repo through the [Claude Code Plugin Directory](https://claude.com/docs) form when you want it listed for Claude Code & Cowork.
+
+### Cursor
 
 Cursor and other Agent Plugin clients can install this repository. Cursor reads `.cursor-plugin/plugin.json`. Portable clients read root `plugin.json` and `mcp.json`.
 
-After install, approve the OAuth prompt in your browser. Sign in, choose a workspace, and grant the scopes you want. Wait until that approval finishes. The agent should not type passwords or paste tokens.
+After install, approve the OAuth prompt in your browser. Sign in, choose a workspace, and grant the scopes you want.
 
 Submit this public repo at [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish) when you want it listed on the Cursor Marketplace.
 
@@ -32,6 +51,24 @@ https://api.dunsocial.com/api/mcp
 ```
 
 The client opens DunSocial for OAuth. Approve access there, then return to the client.
+
+### Claude Code (manual)
+
+```bash
+claude mcp add --transport http dunsocial https://api.dunsocial.com/api/mcp
+```
+
+Then run `/mcp` and complete OAuth.
+
+## Layout
+
+| Path | Client |
+| --- | --- |
+| `.claude-plugin/plugin.json` | Claude Code plugin manifest |
+| `.claude-plugin/marketplace.json` | Claude Code marketplace catalog |
+| `.mcp.json` | Claude Code hosted MCP |
+| `.cursor-plugin/plugin.json` | Cursor plugin manifest |
+| `plugin.json` + `mcp.json` | Portable Agent Plugin clients |
 
 ## Links
 

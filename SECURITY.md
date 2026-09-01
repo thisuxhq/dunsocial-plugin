@@ -8,4 +8,4 @@ This repository is a thin plugin wrapper. It points clients at the hosted DunSoc
 https://api.dunsocial.com/api/mcp
 ```
 
-It does not ship credentials, API keys, or a local server. Authentication is OAuth in the client. Approve access in the browser. Do not put tokens or `Authorization` headers in `mcp.json`. The agent should not type passwords.
+It does not ship credentials, API keys, or a local server. Authentication is OAuth in the client. Approve access in the browser. Do not put tokens or `Authorization` headers in `mcp.json` or `.mcp.json`. The agent should not type passwords.

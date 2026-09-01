@@ -1,0 +1,6 @@
+{
+  "dunsocial": {
+    "type": "http",
+    "url": "https://api.dunsocial.com/api/mcp"
+  }
+}

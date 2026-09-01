@@ -1,0 +1,26 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "dunsocial",
+  "description": "DunSocial agent plugins for Claude Code and Claude Cowork.",
+  "owner": {
+    "name": "THISUX PRIVATE LIMITED",
+    "email": "support@dunsocial.com"
+  },
+  "plugins": [
+    {
+      "name": "dunsocial",
+      "source": "./",
+      "description": "Schedule and publish social posts with OAuth, drafts, media, workspaces, and brand memory.",
+      "version": "1.0.0",
+      "author": {
+        "name": "THISUX PRIVATE LIMITED",
+        "email": "support@dunsocial.com"
+      },
+      "homepage": "https://www.dunsocial.com/mcp",
+      "repository": "https://github.com/thisuxhq/dunsocial-plugin",
+      "license": "MIT",
+      "keywords": ["dunsocial", "mcp", "social", "oauth", "scheduling"],
+      "category": "productivity"
+    }
+  ]
+}
