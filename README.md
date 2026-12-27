@@ -8,7 +8,7 @@ This repo is a thin Agent Plugin for DunSocial's hosted MCP. It is not the produ
 
 | | |
 | --- | --- |
-| URL | `https://api.dunsocial.com/api/mcp` |
+| URL | `https://mcp.dunsocial.com/mcp` |
 | Transport | Streamable HTTP |
 | Auth | OAuth in the client |
 | Registry name | `com.dunsocial/dunsocial` |
@@ -30,7 +30,7 @@ Or load this repo for one session:
 claude --plugin-dir /path/to/dunsocial-plugin
 ```
 
-After install, open `/mcp`, connect DunSocial, and finish the browser OAuth prompt. Sign in, choose a workspace, and grant the scopes you want. Wait until that approval finishes. The agent should not type passwords or paste tokens.
+After install, open `/mcp`, connect DunSocial, and finish the browser OAuth prompt. Sign in, choose one or more workspaces, and grant the scopes you want. Wait until that approval finishes. The agent should not type passwords or paste tokens.
 
 Submit this public repo through the [Claude Code Plugin Directory](https://claude.com/docs) form when you want it listed for Claude Code & Cowork.
 
@@ -38,7 +38,7 @@ Submit this public repo through the [Claude Code Plugin Directory](https://claud
 
 Cursor and other Agent Plugin clients can install this repository. Cursor reads `.cursor-plugin/plugin.json`. Portable clients read root `plugin.json` and `mcp.json`.
 
-After install, approve the OAuth prompt in your browser. Sign in, choose a workspace, and grant the scopes you want.
+After install, approve the OAuth prompt in your browser. Sign in, choose one or more workspaces, and grant the scopes you want.
 
 Submit this public repo at [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish) when you want it listed on the Cursor Marketplace.
 
@@ -47,7 +47,7 @@ Submit this public repo at [cursor.com/marketplace/publish](https://cursor.com/m
 In any OAuth-capable MCP client, add a Streamable HTTP server named DunSocial:
 
 ```text
-https://api.dunsocial.com/api/mcp
+https://mcp.dunsocial.com/mcp
 ```
 
 The client opens DunSocial for OAuth. Approve access there, then return to the client.
@@ -55,7 +55,7 @@ The client opens DunSocial for OAuth. Approve access there, then return to the c
 ### Claude Code (manual)
 
 ```bash
-claude mcp add --transport http dunsocial https://api.dunsocial.com/api/mcp
+claude mcp add --transport http dunsocial https://mcp.dunsocial.com/mcp
 ```
 
 Then run `/mcp` and complete OAuth.
