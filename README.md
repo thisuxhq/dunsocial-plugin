@@ -15,6 +15,18 @@ This repo is a thin Agent Plugin for DunSocial's hosted MCP. It is not the produ
 
 Hosted only. No API key, no token paste, and no `Authorization` header in MCP config. Confirm with the user before publishing a post.
 
+## AI models used by some tools
+
+Three tools pass your request to another AI model, which writes the result. The model is Claude, run by Anthropic. DunSocial calls it through Cloudflare AI Gateway.
+
+| Tool | What is sent to Anthropic |
+| --- | --- |
+| `repurpose_content` | The post you want adapted and your workspace's brand voice |
+| `get_daily_ideas` | Your brand voice, saved memories, recent posts and connected networks |
+| `generate_alt_text` | The image you choose |
+
+When you save, update or search memories, Cloudflare Workers AI turns the text into numbers so it can be searched. That model does not write anything.
+
 ## Install
 
 ### Claude Code

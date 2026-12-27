@@ -11,7 +11,7 @@
       "name": "dunsocial",
       "source": "./",
       "description": "Schedule and publish social posts with OAuth, drafts, media, workspaces, and brand memory.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "THISUX PRIVATE LIMITED",
         "email": "support@dunsocial.com"
