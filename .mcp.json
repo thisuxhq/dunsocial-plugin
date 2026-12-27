@@ -1,6 +1,6 @@
 {
   "dunsocial": {
     "type": "http",
-    "url": "https://api.dunsocial.com/api/mcp"
+    "url": "https://mcp.dunsocial.com/mcp"
   }
 }
