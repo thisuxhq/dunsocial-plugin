@@ -44,33 +44,15 @@ claude --plugin-dir /path/to/dunsocial-plugin
 
 After install, open `/mcp`, connect DunSocial, and finish the browser OAuth prompt. Sign in, choose one or more workspaces, and grant the scopes you want. Wait until that approval finishes. The agent should not type passwords or paste tokens.
 
-Submit this public repo through the [Claude Code Plugin Directory](https://claude.com/docs) form when you want it listed for Claude Code & Cowork.
-
 ### Cursor
 
 Cursor and other Agent Plugin clients can install this repository. Cursor reads `.cursor-plugin/plugin.json`. Portable clients read root `plugin.json` and `mcp.json`.
 
 After install, approve the OAuth prompt in your browser. Sign in, choose one or more workspaces, and grant the scopes you want.
 
-Submit this public repo at [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish) when you want it listed on the Cursor Marketplace.
+## Other MCP clients
 
-## Add the MCP URL yourself
-
-In any OAuth-capable MCP client, add a Streamable HTTP server named DunSocial:
-
-```text
-https://mcp.dunsocial.com/mcp
-```
-
-The client opens DunSocial for OAuth. Approve access there, then return to the client.
-
-### Claude Code (manual)
-
-```bash
-claude mcp add --transport http dunsocial https://mcp.dunsocial.com/mcp
-```
-
-Then run `/mcp` and complete OAuth.
+The plugin already declares the hosted server, so there is nothing else to add. Setup for clients that don't use plugins is at [dunsocial.com/mcp](https://www.dunsocial.com/mcp).
 
 ## Layout
 
