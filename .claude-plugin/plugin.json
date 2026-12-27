@@ -1,7 +1,7 @@
 {
   "name": "dunsocial",
   "displayName": "DunSocial",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Schedule and publish social posts with OAuth, drafts, media, workspaces, and brand memory.",
   "author": {
     "name": "THISUX PRIVATE LIMITED",
@@ -10,6 +10,11 @@
   },
   "homepage": "https://www.dunsocial.com/mcp",
   "repository": "https://github.com/thisuxhq/dunsocial-plugin",
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.dunsocial.com/docs/mcp",
+  "supportUrl": "https://www.dunsocial.com/docs/contact",
+  "privacyPolicyUrl": "https://www.dunsocial.com/privacy",
+  "termsOfServiceUrl": "https://www.dunsocial.com/terms",
   "license": "MIT",
   "keywords": [
     "social media",
